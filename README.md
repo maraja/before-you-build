@@ -1,7 +1,5 @@
 # Before You Build
 
-A free kit for anyone starting a new piece of software with AI, from Agentic Amit's video "Building a real app".
-
 Before any code gets written, it interviews you in rounds and asks you a lot of questions: your goal, your users, your user flows, edge cases, platforms, design, the backend, AI, sign-in, distribution, cost, security, UX, accessibility and more. If you're not technical, it explains everything in plain language and recommends an answer when you're not sure. If you're an engineer, it lets you skip what you already know. Then it writes one complete build brief, asks for your OK, and only then starts building.
 
 ## What's inside
