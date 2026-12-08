@@ -7,7 +7,7 @@
    brackets, folder name matches name, exactly one SKILL.md, every referenced file exists).
 3. Lints every kit file for em dashes, en dashes and banned words.
 4. Writes dist/before-you-build-skill.zip (folder at the root, for claude.ai upload)
-   and dist/before-you-build-kit.zip (everything, for the download page).
+   and dist/before-you-build-kit.zip (everything, with the README pictures in assets/, for the download page).
 
 Run from anywhere:  python3 tools/build.py
 """
@@ -107,6 +107,9 @@ def build_zips(name):
         for f in KIT_FILES:
             add(zf, KIT / f, f"{root}/{f}")
         add(zf, skill_zip, f"{root}/{skill_zip.name}")
+        for p in sorted((KIT / "assets").glob("*")):
+            if p.is_file() and p.name != ".DS_Store":
+                add(zf, p, f"{root}/assets/{p.name}")
         for p in skill_files():
             add(zf, p, f"{root}/skill/{name}/{p.relative_to(SKILL).as_posix()}")
     for z in (skill_zip, kit_zip):
