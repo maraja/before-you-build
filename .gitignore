@@ -1,0 +1,5 @@
+# Kept local, not part of the published kit
+NOTE-FOR-AMIT.md
+dry-run/
+.DS_Store
+__pycache__/
